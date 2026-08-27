@@ -1,4 +1,4 @@
-# Week 1 – Data Cleaning and Preliminary Analysis with R
+Data Cleaning and Preliminary Analysis with R
 
 ## 📌 Project Overview
 
